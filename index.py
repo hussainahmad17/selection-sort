@@ -18,6 +18,7 @@
 
 
 
+import utils.session
 array = [12,100,90,34,1,67,89]
 def task(array):
     n = len(array)
